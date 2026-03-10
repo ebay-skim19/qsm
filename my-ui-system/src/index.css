@@ -1,0 +1,50 @@
+/* QSM 디자인 토큰 */
+:root {
+  --color-accent: #6a55e8;
+  --color-text: #4e5054;
+  --color-text-heading: #19191a;
+  --color-text-muted: #888888;
+  --color-text-link: #00a0f1;
+  --color-error: #ff422e;
+  --color-border: #dcdde2;
+  --color-border-popup-divider: #eeeeee;
+  --color-border-image-upload: #c8c9cf;
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f1f1f3;
+  --color-bg-table-header: #f9f9fb;
+  --color-bg-image-upload-icon: #d0d1d8;
+  --font-size-base: 14px;
+  --font-size-error: 13px;
+  --border-radius-button: 3px;
+  --border-radius-popup: 12px;
+}
+
+/* 전역 기본값 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  font-family: sans-serif;
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* button 전역 스타일 초기화 (styled-components 충돌 방지) */
+button {
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
